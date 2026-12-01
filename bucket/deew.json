@@ -1,5 +1,5 @@
 {
-    "version": "5.6.0",
+    "version": "5.7.4",
     "description": "Dolby Encoding Engine Wrapper",
     "homepage": "https://github.com/pcroland/deew",
     "license": "MIT",
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pcroland/deew/releases/download/5.6.0/deew.exe",
-            "hash": "4da82de0b26e05eff7908041c370e86bd67911b8caa011a0f0692aea076d65c7"
+            "url": "https://github.com/pcroland/deew/releases/download/5.7.4/deew.exe",
+            "hash": "940b408067f7d34726adfdfacf4db3ff4e6c3af12251225ad1a063a730bb7bbf"
         }
     },
     "post_install": [
